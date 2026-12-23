@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration - KIMO D'OR 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="candidate.html">Devenir candidat</a>
+        <a href="candidates.html">Candidats</a>
+        <a href="results.html">Résultats</a>
+        <a href="admin.html">Administration</a>
+    </nav>
+
+    <header>
+        <h1>Administration</h1>
+        <p>Gestion des candidats et des votes</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Tableau de bord</h2>
+
+            <div id="adminList">
+                <p>Aucun candidat enregistré.</p>
+            </div>
+
+            <h3 id="adminTotalVotes">Total des votes : 0</h3>
+            <br>
+
+            <button id="resetVotes">Réinitialiser les votes</button>
+
+            <p>
+                Attention : cette action remet tous les votes à zéro.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 KIMO D'OR 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        const password = prompt("Mot de passe administrateur :");
+
+        if (password !== "admin123") {
+            alert("Accès refusé.");
+            window.location.href = "index.html";
+        }
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

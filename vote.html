@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voter - KIMO D'OR 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <img src="images/KIMO.webp" alt="Logo KIMO D'OR" class="main-logo">
+        <h1>Vote officiel</h1>
+        <p>KIMO D'OR 2026</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="candidates.html">Les candidats</a>
+        <a href="vote.html">Voter</a>
+        <a href="results.html">Résultats</a>
+    </nav>
+
+    <main class="section">
+        <h2>Choisissez vos trois candidats</h2>
+        <p>Chaque votant doit sélectionner trois personnes différentes.</p>
+
+        <form id="voteForm">
+
+            <label for="firstChoice">🥇 Premier choix — 10 points</label>
+            <select id="firstChoice" required>
+                <option value="">Choisir un candidat</option>
+            </select>
+
+            <label for="secondChoice">🥈 Deuxième choix — 5 points</label>
+            <select id="secondChoice" required>
+                <option value="">Choisir un candidat</option>
+            </select>
+
+            <label for="thirdChoice">🥉 Troisième choix — 3 points</label>
+            <select id="thirdChoice" required>
+                <option value="">Choisir un candidat</option>
+            </select>
+
+            <button type="submit" class="main-button">
+                Confirmer mon vote
+            </button>
+
+        </form>
+
+        <p id="voteMessage"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 KIMO D'OR — Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
